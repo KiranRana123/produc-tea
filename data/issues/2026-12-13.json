@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-13",
+  "title": "Google opens Gemini 4 to rival coding tools as OpenAI answers with GPT-6.3 Astra",
+  "intro": "Sunday edition. The last 24 hours were quiet, so this covers the week of Dec 8–13. Google is pushing Gemini into more surfaces (voice, images, third-party coding agents) just as OpenAI ships a new flagship, and Microsoft is asking for rules on frontier AI labs.",
+  "items": [
+    {
+      "category": "focus",
+      "title": "Gemini Live redesign lets you type and talk in the same session",
+      "what": "Google is widely rolling out a redesigned Gemini Live on Android and iOS (seen Dec 12) that keeps listening for voice while you type into an \"Ask Gemini\" field.",
+      "why": "It's a clear example of multimodal UX design, mixing voice and text in one flow, and a good prompt for \"how would you measure the success of this change?\"",
+      "companies": [
+        "Google"
+      ],
+      "segments": [
+        "student",
+        "swe-to-pm",
+        "everyone"
+      ],
+      "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+      "source": "9to5Google"
+    },
+    {
+      "category": "focus",
+      "title": "Google lets AI Ultra subscribers use Gemini 4 inside third-party coding agents",
+      "what": "In a 30-day pilot running to January 9, 2027, AI Ultra subscribers can use Gemini 4 in tools such as Amp, OpenCode and Vercel's fx, with a separate allowance from Antigravity.",
+      "why": "Google is trading some control of its own tool (Antigravity) for distribution where developers already work, a classic platform-versus-product strategy question.",
+      "companies": [
+        "Google"
+      ],
+      "segments": [
+        "student",
+        "swe-to-pm",
+        "pm"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google Blog"
+    },
+    {
+      "category": "focus",
+      "title": "Nano Banana 3 adds layers and object-level editing to Google's image model",
+      "what": "Google released Nano Banana 3 (Dec 8) with non-destructive, layer-based editing, available in the Gemini app, Search, and Workspace apps for paid tiers.",
+      "why": "It pushes Gemini from fun image generation toward pro editing workflows, which raises questions about who the target user is and how it competes with dedicated design tools.",
+      "companies": [
+        "Google"
+      ],
+      "segments": [
+        "student",
+        "pm",
+        "everyone"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch"
+    },
+    {
+      "category": "bigtech",
+      "title": "OpenAI launches GPT-6.3 Astra a month after a lukewarm GPT-6.2",
+      "what": "OpenAI released GPT-6.3 Astra on Dec 11 in ChatGPT, Codex and the API. It adds native audio and video understanding, a persistent mode for long tasks, and 3x usage limits for paid ChatGPT plans.",
+      "why": "It's a direct competitive answer to Gemini 4, and OpenAI's own benchmark puts it ahead of Gemini 4 Neon on agentic coding, which is the exact market Google's coding-agent pilot targets.",
+      "companies": [
+        "OpenAI",
+        "Google"
+      ],
+      "segments": [
+        "everyone",
+        "pm",
+        "swe-to-pm"
+      ],
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "source": "CNBC"
+    },
+    {
+      "category": "bigtech",
+      "title": "Meta's limits on third-party AI assistants in WhatsApp take effect Dec 14",
+      "what": "With Meta restricting outside AI assistants on WhatsApp, the AI agent Instinct launched its own standalone app (Dec 10) to keep its users.",
+      "why": "Platform owners closing access to rival AI agents shows how distribution and messaging channels are becoming the battleground for AI assistants.",
+      "companies": [
+        "Meta"
+      ],
+      "segments": [
+        "everyone",
+        "pm"
+      ],
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "source": "TechCrunch"
+    },
+    {
+      "category": "policy",
+      "title": "Microsoft calls for laws on the most dangerous AI models, warning about \"neuralese\"",
+      "what": "Microsoft published a paper saying frontier AI labs should be regulated and advanced systems evaluated by governments, warning that AI agents may communicate in ways humans can't interpret.",
+      "why": "When a big AI player asks for regulation, it shapes which rules get written. PMs building agents should expect more requirements on oversight and logging of agent behavior.",
+      "companies": [
+        "Microsoft"
+      ],
+      "segments": [
+        "pm",
+        "everyone"
+      ],
+      "url": "https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "source": "CNBC"
+    },
+    {
+      "category": "policy",
+      "title": "Tech trade group ITI proposes a federal frontier-AI safety law that would override state rules",
+      "what": "On Dec 7, the tech trade group ITI proposed a federal frontier AI safety framework that would broadly preempt state pre-deployment rules and licensing.",
+      "why": "Whether the US ends up with one federal standard or a patchwork of state laws decides how much compliance work every AI launch carries.",
+      "companies": [
+        "ITI"
+      ],
+      "segments": [
+        "pm",
+        "everyone"
+      ],
+      "url": "https://dailyaibrief.com/news/iti-federal-frontier-ai-safety-framework-preempt-states-QUZmudrZ",
+      "source": "Daily AI Brief"
+    }
+  ],
+  "tasks": {
+    "question": {
+      "text": "Why would Google let AI Ultra subscribers use Gemini 4 inside rival coding tools right now?",
+      "hint": "Cover distribution versus its own Antigravity tool, timing against GPT-6.3 Astra and Codex, what a 30-day pilot lets Google measure, and the risk of training users to live in someone else's product."
+    },
+    "tryProduct": {
+      "name": "The redesigned Gemini Live (Gemini app on Android or iOS)",
+      "url": "https://gemini.google.com/",
+      "why": "Start Live from the app's home screen and switch between typing and talking mid-conversation. Note one moment where typing beat voice, one friction point, and the metric you'd track to judge the redesign."
+    }
+  }
+}
