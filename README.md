@@ -3,8 +3,7 @@
 **The tea behind tech.** Know what's happening. Understand why. Think like a PM.
 
 A daily product and interview-prep briefing site for engineers moving into PM, APM
-candidates, experienced PMs, and anyone following product news. It is plain HTML, CSS
-and JavaScript, with no build step, so it runs on GitHub Pages for free.
+candidates, experienced PMs, and anyone following product news.
 
 ## What's in it
 
@@ -72,13 +71,13 @@ names in your prompt too.
 
 `.nojekyll` is included so GitHub serves the files as they are.
 
-## Later: email newsletter
+## Coming Soon: email newsletter
 
 Sign up for a free newsletter service that accepts a plain HTML form (for example
 Buttondown). Put its form URL in `config.js` under `newsletter.formAction`, and set
 `enabled: true`.
 
-## Later: discussion
+## Coming Soon: discussion
 
 Enable Discussions on the repo, get the IDs from https://giscus.app, fill in
 `config.js` under `giscus`, and set `enabled: true`.
